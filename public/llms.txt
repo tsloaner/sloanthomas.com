@@ -1,10 +1,10 @@
 # Thomas Sloan
 
-> Freelance marketing consultant for B2B SaaS founders and marketing leaders ($3M–$20M ARR), applying behavioral science and signaling theory to marketing strategy. Core thesis: marketing failure is usually judgment-avoidance, not an execution problem. Rigor is not a strategy.
+> Freelance marketing consultant for B2B SaaS founders and marketing leaders (roughly Series A–C, $1M–$30M), applying behavioral science and signaling theory to marketing strategy. Core thesis: marketing failure is usually judgment-avoidance, not an execution problem. Rigor is not a strategy.
 
 ## Services
 
-- [Services](https://sloanthomas.com/services): Three engagement types. The Diagnostic — a focused audit finding where marketing signals the wrong things, where friction kills conversion, and which strategic calls have been quietly avoided; for founders/leaders who sense something's off but can't name it. The Behavioral Architecture Sprint — rebuilds funnel logic and lifecycle flows around how customers actually decide, not how funnel diagrams assume; for teams with a signup-to-activation or trial-to-paid gap they can't explain from the data alone. Strategic Advisory — ongoing thought partnership that pressure-tests plans and pushes toward high-leverage, politically uncomfortable calls; for leaders mid-repositioning or pivot who want a sharp voice willing to push back.
+- [Services](https://sloanthomas.com/services): Three engagement types. The Diagnostic ($3,000 fixed fee, 3 weeks) — a focused audit finding where marketing signals the wrong things, where friction kills conversion, and which strategic calls have been quietly avoided; for founders/leaders who sense something's off but can't name it. The Behavioral Architecture Sprint — rebuilds funnel logic and lifecycle flows around how customers actually decide, not how funnel diagrams assume; for teams with a signup-to-activation or trial-to-paid gap they can't explain from the data alone. Strategic Advisory — ongoing thought partnership that pressure-tests plans and pushes toward high-leverage, politically uncomfortable calls; for leaders mid-repositioning or pivot who want a sharp voice willing to push back.
 
 ## Essays
 

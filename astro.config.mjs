@@ -15,16 +15,20 @@ export default defineConfig({
       name: 'Fraunces',
       cssVariable: '--font-display',
       provider: fontProviders.fontsource(),
+      // One variable file covers every weight, so bold text uses the real bold
+      weights: ['100 900'],
     },
     {
       name: 'DM Sans',
       cssVariable: '--font-body',
       provider: fontProviders.fontsource(),
+      weights: ['100 900'],
     },
     {
       name: 'Space Mono',
       cssVariable: '--font-mono',
       provider: fontProviders.fontsource(),
+      weights: [400, 700],
     },
   ],
 
@@ -32,5 +36,6 @@ export default defineConfig({
     plugins: [tailwindcss()]
   },
 
-  integrations: [sitemap()]
+  // The one-pager is noindex, so keep it out of the sitemap too
+  integrations: [sitemap({ filter: (page) => !page.includes('/diagnostic') })]
 });
